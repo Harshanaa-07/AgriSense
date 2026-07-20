@@ -1,0 +1,97 @@
+:root {
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  color: #18332d;
+  background: #edf5f1;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* AgriSense brand */
+  --primary: #0f766e;
+  --primary-dark: #0b5f59;
+  --primary-deep: #084c47;
+
+  --primary-soft: #dff3ed;
+  --primary-pale: #edf8f4;
+
+  /* Background layers */
+  --background: #edf5f1;
+  --background-deep: #e4f0eb;
+  --surface: #fffefb;
+  --surface-soft: #f5faf7;
+  --surface-green: #eaf6f1;
+  --surface-aqua: #e8f6f5;
+
+  /* Typography */
+  --text-primary: #172b27;
+  --text-secondary: #5c716a;
+  --text-muted: #82928c;
+
+  /* Borders */
+  --border: #d4e3dc;
+  --border-strong: #bfd5cc;
+
+  /* Shadows */
+  --shadow-sm:
+    0 4px 12px rgba(30, 67, 57, 0.05),
+    0 1px 3px rgba(30, 67, 57, 0.04);
+
+  --shadow-md:
+    0 12px 30px rgba(30, 67, 57, 0.08),
+    0 3px 8px rgba(30, 67, 57, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 12% 8%,
+      rgba(15, 118, 110, 0.09),
+      transparent 32rem
+    ),
+    linear-gradient(
+      180deg,
+      #f4f9f6 0%,
+      var(--background) 38%,
+      #e9f3ee 100%
+    );
+
+  color: var(--text-primary);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
